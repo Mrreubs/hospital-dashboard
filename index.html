@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Clinic Dashboard 2025</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;600;800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="dashboard">
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+        </label>
+        <div class="sidebar-top">
+          <div class="logo">Clinic<span>2025</span></div>
+          <div class="user-profile" tabindex="0">
+            <img
+              src="https://i.pravatar.cc/40"
+              alt="User Avatar"
+              class="avatar"
+            />
+            <span class="username">John Doe</span>
+            <span class="arrow">▼</span>
+            <ul class="dropdown-menu">
+              <li><a href="#">Profile</a></li>
+              <li><a href="#">Settings</a></li>
+              <li><a href="#">Logout</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+        <label for="nav-toggle" class="nav-toggle-label">
+          <span></span>
+        </label>
+
+        <nav class="nav">
+          <a href="#" class="nav-item active" title="Dashboard">
+            <span class="icon">🏠</span><span class="label">Dashboard</span>
+          </a>
+          <a href="#" class="nav-item" title="Appointments">
+            <span class="icon">📅</span><span class="label">Appointments</span>
+          </a>
+          <a href="#" class="nav-item" title="Prescriptions">
+            <span class="icon">💊</span><span class="label">Prescriptions</span>
+          </a>
+          <a href="#" class="nav-item" title="Medical History">
+            <span class="icon">📚</span
+            ><span class="label">Medical History</span>
+          </a>
+          <a href="#" class="nav-item" title="Lab Results">
+            <span class="icon">🧪</span><span class="label">Lab Results</span>
+          </a>
+          <a href="#" class="nav-item" title="Messages">
+            <span class="icon">💬</span><span class="label">Messages</span>
+          </a>
+          <a href="#" class="nav-item" title="Settings">
+            <span class="icon">⚙️</span><span class="label">Settings</span>
+          </a>
+          <a href="#" class="nav-item logout" title="Logout">
+            <span class="icon">🚪</span><span class="label">Logout</span>
+          </a>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <main class="main-content">
+        <header class="header">
+          <div class="header-left">
+            <h1>Dashboard</h1>
+          </div>
+          <div class="header-right">
+            <p class="datetime">Oct 8, 2025 | 09:30 AM</p>
+          </div>
+        </header>
+        <!-- Overview Section -->
+        <section class="overview">
+          <div class="card hero-card next-appointment">
+            <h2>Next Appointment</h2>
+            <p><strong>Dr. Alice Morgan</strong></p>
+            <p>Oct 10, 2025 | 10:00 AM</p>
+            <p>Room 305 - Cardiology</p>
+          </div>
+
+          <div class="cards-row">
+            <div class="card summary-tile prescriptions">
+              <h3>Active Prescriptions</h3>
+              <p>3 Medications</p>
+            </div>
+            <div class="card summary-tile messages">
+              <h3>Unread Messages</h3>
+              <p>2 New <span class="badge pulse">2</span></p>
+            </div>
+            <div class="card summary-tile last-visit">
+              <h3>Last Visit Summary</h3>
+              <p>Routine check-up, all normal</p>
+            </div>
+            <div class="card summary-tile lab-results">
+              <h3>Lab Results</h3>
+              <p>Bloodwork normal</p>
+              <div class="sparkline">
+                <div class="bar" style="height: 10px"></div>
+                <div class="bar" style="height: 25px"></div>
+                <div class="bar" style="height: 15px"></div>
+                <div class="bar" style="height: 30px"></div>
+                <div class="bar" style="height: 20px"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Detailed Sections -->
+        <section class="details-grid">
+          <!-- Appointment List -->
+          <section class="card appointments">
+            <h2>Appointments</h2>
+            <table>
+              <thead>
+                <tr>
+                  <th>Date</th>
+                  <th>Doctor</th>
+                  <th>Department</th>
+                  <th>Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="upcoming">
+                  <td>Oct 10, 2025</td>
+                  <td>Dr. Alice Morgan</td>
+                  <td>Cardiology</td>
+                  <td><span class="status upcoming">Upcoming</span></td>
+                </tr>
+                <tr>
+                  <td>Sep 5, 2025</td>
+                  <td>Dr. Raj Patel</td>
+                  <td>Dermatology</td>
+                  <td><span class="status completed">Completed</span></td>
+                </tr>
+                <tr>
+                  <td>Aug 20, 2025</td>
+                  <td>Dr. Emily Stone</td>
+                  <td>Neurology</td>
+                  <td><span class="status completed">Completed</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </section>
+
+          <!-- Prescription List -->
+          <section class="card prescriptions-list">
+            <h2>Prescriptions</h2>
+            <div class="prescription-card">
+              <h3>Atorvastatin</h3>
+              <p>10mg daily</p>
+              <div class="progress-bar">
+                <div class="progress" style="width: 60%"></div>
+              </div>
+              <p class="status-label">Active - 18 days left</p>
+            </div>
+            <div class="prescription-card expired">
+              <h3>Ibuprofen</h3>
+              <p>200mg as needed</p>
+              <div class="progress-bar">
+                <div class="progress" style="width: 0%"></div>
+              </div>
+              <p class="status-label">Expired</p>
+            </div>
+            <div class="prescription-card">
+              <h3>Lisinopril</h3>
+              <p>5mg daily</p>
+              <div class="progress-bar">
+                <div class="progress" style="width: 85%"></div>
+              </div>
+              <p class="status-label">Active - 30 days left</p>
+            </div>
+          </section>
+
+          <!-- Medical History -->
+          <section class="card medical-history">
+            <h2>Medical History</h2>
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="date">2019</div>
+                <div class="content">
+                  <h4>Appendectomy</h4>
+                  <p>Successful surgery, no complications.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="date">2021</div>
+                <div class="content">
+                  <h4>Allergy Diagnosis</h4>
+                  <p>Identified pollen allergy, prescribed medication.</p>
+                </div>
+              </div>
+              <div class="timeline-item">
+                <div class="date">2023</div>
+                <div class="content">
+                  <h4>Routine Checkup</h4>
+                  <p>
+                    Blood pressure slightly elevated; advised lifestyle changes.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- Messages -->
+          <section class="card messages-list">
+            <h2>Messages</h2>
+            <ul>
+              <li class="unread">
+                <strong>Dr. Alice Morgan:</strong> Your lab results are in. All
+                looks good.
+                <span class="time">2h ago</span>
+              </li>
+              <li>
+                <strong>Reception:</strong> Reminder: Your appointment on Oct
+                10.
+                <span class="time">1d ago</span>
+              </li>
+              <li class="unread">
+                <strong>Dr. Raj Patel:</strong> Please schedule a follow-up
+                visit.
+                <span class="time">3d ago</span>
+              </li>
+            </ul>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

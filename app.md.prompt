@@ -1,0 +1,20 @@
+Objective: Implement a pure CSS mobile navigation toggle for the main sidebar using the      
+"checkbox hack" method. All changes will be in the index.html and style.css files for the exam result project.  
+Phase 1: Modify `index.html`
+
+1. Locate the Sidebar: Open index.html and find the <aside> element that serves as the sidebar.
+
+2. Insert the Toggle Elements: Inside the sidebar, just before the <nav> element, you must      insert two new elements:  * First, an <input> element. It must be a checkbox, have an id  (e.g., nav-toggle), and a         class for styling (e.g., nav-toggle).       * Second, a <label> element. Its for attribute must exactly match the id of the checkbox you just created. This label will be our visible hamburger button. Give it a class for styling (e.g., nav-toggle-label).  
+
+3. Prepare the Hamburger Icon: Inside the <label>element, place a single <span> element. We      will style this span and its pseudo-elements in the CSS to create the three lines of the      hamburger icon.  
+
+Phase 2: Modify `style.css`   
+1. Hide the Checkbox: Create a new CSS rule to select the checkbox by its class. Set its display property to none. It must be present in the HTML but not visible on the page.   
+
+2. Style the Hamburger Label: * Create a rule for the label's class. By default, set its display to none so it doesn't         appear on desktop views. Give it a cursor of pointer. * Create a rule for the span inside the label, as well as for its ::before and ::after pseudo-elements. Style them to be horizontal bars by giving them a width, height, and background-color. Use position: absolute and the top property to stack them         vertically, creating the hamburger icon. Add a transition for smooth animation.   
+
+3. Control Mobile Visibility: * Go to the media query used for mobile screens. * Inside this media query, create a rule to make the hamburger label visible by setting its display to block. * In the same media query, ensure the main navigation menu (<nav>) is hidden by default by setting its display property to none.   
+
+4. Implement the Toggle Mechanism:* Create the main toggle rule. This rule will use the :checked pseudo-class on the hidden checkbox and the general sibling combinator (~) to target the navigation menu. * The selector should look like this: .nav-toggle:checked ~ .nav. * In this rule, set the display property of the navigation menu to flex or block so that it appears when the user clicks the label (and thus checks the box).   
+
+5. Animate the Icon to an "X": * Create another set of rules that also use the .nav-toggle:checked ~ selector combination.  Target the span inside the label and its pseudo-elements.* Use the transform property to rotate the lines into an "X" shape. The middle span should rotate by 45 degrees. The ::before and ::after pseudo-elements should be rotated and repositioned to form the other line of the "X".       
